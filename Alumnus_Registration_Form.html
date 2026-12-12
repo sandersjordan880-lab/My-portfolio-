@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alumnus Registration Form - Sandra Adwoa Asuonye</title>
+    <link rel="stylesheet" href="My Social Life-Assignmet 3/css/style.css">
+    <style>
+        /* Internal CSS: Distinct Royal Burgundy & Gold Heritage Theme for Alumnus Registration Page */
+        body {
+            background-color: #f8f4f6;
+        }
+        .page-container {
+            border-color: #5c1a33;
+            box-shadow: 0 6px 18px rgba(92, 26, 51, 0.12);
+        }
+        header {
+            background: linear-gradient(135deg, #5c1a33 0%, #7d2446 100%);
+            border-bottom: 3px solid #c99a2e;
+        }
+        header p {
+            color: #f7e4ec;
+        }
+        nav {
+            background: linear-gradient(180deg, #f6edf1 0%, #ebd9e1 100%);
+            border-bottom-color: #5c1a33;
+        }
+        nav ul li a {
+            color: #5c1a33;
+            border-color: #d6b6c4;
+        }
+        nav ul li a:hover,
+        nav ul li a.active {
+            background-color: #5c1a33;
+            color: #ffffff;
+            border-color: #421124;
+        }
+        .content-wrapper {
+            border-bottom-color: #5c1a33;
+        }
+        aside {
+            background-color: #fdf9fb;
+            border-right-color: #5c1a33;
+        }
+        aside h3, main h2, legend, .form-group label {
+            color: #5c1a33;
+        }
+        aside h3, main h2 {
+            border-bottom-color: #e3c8d4;
+        }
+        fieldset {
+            background-color: #fffcfd;
+            border-color: #d6b6c4;
+            border-top: 3px solid #c99a2e;
+        }
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #5c1a33;
+            box-shadow: 0 0 0 3px rgba(92, 26, 51, 0.12);
+        }
+        .btn-primary {
+            background-color: #5c1a33;
+        }
+        .btn-primary:hover {
+            background-color: #421124;
+        }
+        footer {
+            background-color: #5c1a33;
+            border-top: 3px solid #c99a2e;
+        }
+    </style>
+</head>
+<body>
+    <div class="page-container">
+        <header>
+            <h1>SANDRA ADWOA ASUONYE</h1>
+            <p>Index Number: 10346106 | University of Professional Studies, Accra (UPSA)</p>
+        </header>
+        <nav aria-label="Main Navigation">
+            <ul>
+                <li><a href="My Social Life-Assignmet 3/index.html">Autobiography</a></li>
+                <li><a href="My Social Life-Assignmet 3/myfavfood.html">My Favourite Food</a></li>
+                <li><a href="My Social Life-Assignmet 3/social_life.html">My Social Life</a></li>
+                <li><a href="personal_timetable.html">Personal Timetable</a></li>
+                <li><a href="Alumnus_Registration_Form.html" class="active">Alumnus Registration</a></li>
+            </ul>
+        </nav>
+        <div class="content-wrapper">
+            <aside>
+                <h3>Alumni Association</h3>
+                <p><strong>School:</strong> Saint Monica's Senior High School</p>
+                <p><strong>House:</strong> Monica's House</p>
+                <p><strong>Status:</strong> Boarding</p>
+                <p><strong>Year Group:</strong> 2024 Alumna</p>
+                <h3>Registration Guide</h3>
+                <ul>
+                    <li>Verify your personal contact details.</li>
+                    <li>Confirm your former basic and senior high school records.</li>
+                    <li>Click <strong>Register</strong> to submit your alumni profile.</li>
+                </ul>
+            </aside>
+            <main>
+                <section>
+                    <h2>Alumnus Registration Form</h2>
+                    <p>
+                        Saint Monica's Senior High School Alumni &mdash; Please complete the form below to register as an alumna.
+                    </p>
+                    <form action="#" method="post">
+                        <fieldset>
+                            <legend>Personal Information</legend>
+                            <div class="form-group">
+                                <label for="fullname">Full Name:</label>
+                                <input type="text" id="fullname" name="fullname" value="Sandra Adwoa Asuonye" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="dob">Date of Birth:</label>
+                                <input type="date" id="dob" name="dob" value="2006-10-31">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number:</label>
+                                <input type="tel" id="phone" name="phone" value="0503482171">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address:</label>
+                                <input type="email" id="email" name="email" value="sandersjordan880@gmail.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="region">Region of Basic School:</label>
+                                <select id="region" name="region">
+                                    <option value="Greater Accra" selected>Greater Accra</option>
+                                    <option value="Ashanti">Ashanti</option>
+                                    <option value="Central">Central</option>
+                                    <option value="Eastern">Eastern</option>
+                                    <option value="Western">Western</option>
+                                    <option value="Western North">Western North</option>
+                                    <option value="Volta">Volta</option>
+                                    <option value="Oti">Oti</option>
+                                    <option value="Northern">Northern</option>
+                                    <option value="Savannah">Savannah</option>
+                                    <option value="North East">North East</option>
+                                    <option value="Upper East">Upper East</option>
+                                    <option value="Upper West">Upper West</option>
+                                    <option value="Bono">Bono</option>
+                                    <option value="Bono East">Bono East</option>
+                                    <option value="Ahafo">Ahafo</option>
+                                </select>
+                            </div>
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>School Information</legend>
+                            <div class="form-group">
+                                <label for="school">Former Basic School Attended:</label>
+                                <input type="text" id="school" name="school" value="Burma Camp Garrison School">
+                            </div>
+                            <div class="form-group">
+                                <label for="shs">Senior High School Attended:</label>
+                                <input type="text" id="shs" name="shs" value="Saint Monica's Senior High School">
+                            </div>
+                            <div class="form-group">
+                                <label for="house">House:</label>
+                                <input type="text" id="house" name="house" value="Monica's House">
+                            </div>
+                            <div class="form-group">
+                                <label for="dorm">Dormitory:</label>
+                                <input type="text" id="dorm" name="dorm" value="Boarding">
+                            </div>
+                            <div class="form-group">
+                                <label for="program">Program Offered:</label>
+                                <input type="text" id="program" name="program" value="General Arts">
+                            </div>
+                            <div class="form-group">
+                                <label for="year">Year of Completion:</label>
+                                <input type="number" id="year" name="year" min="1900" max="2100" value="2024">
+                            </div>
+                            <div class="form-group">
+                                <label for="date">Date of Registration:</label>
+                                <input type="date" id="date" name="date" value="2026-11-21">
+                            </div>
+                            <div class="form-group">
+                                <label for="address">Current Address:</label>
+                                <textarea id="address" name="address" rows="3">Burma Camp, Accra</textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Additional Information:</label>
+                                <textarea id="message" name="message" rows="4">I am proud to be an alumna of Saint Monica's Senior High School. I completed my education in 2024 and look forward to staying connected with fellow alumni and supporting the school community.</textarea>
+                            </div>
+                            <div class="form-actions">
+                                <input type="submit" value="Register" class="btn btn-primary">
+                                <input type="reset" value="Clear Form" class="btn btn-secondary">
+                            </div>
+                        </fieldset>
+                    </form>
+                </section>
+            </main>
+        </div>
+        <footer>
+            <p><strong>Created by:</strong> Sandra Adwoa Asuonye (Index: 10346106)</p>
+            <p>IT4: Web Development I &bull; University of Professional Studies, Accra (UPSA) &copy; 2026</p>
+        </footer>
+    </div>
+</body>
+</html>
